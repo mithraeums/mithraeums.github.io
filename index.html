@@ -996,6 +996,9 @@ window.MITH = (function(){
       { slug:'debug',     title:'debug',     summary:'Find the real cause before touching code: read the evidence, reproduce, shrink, then fix with a test that fails on the old code.' },
       { slug:'gitflow',   title:'gitflow',   summary:'A reviewed push flow for agent-written code: check · push · merge · tag, y/N at every step, commits under your name only.' },
       { slug:'ship',      title:'ship',      summary:'The pre-push gate: build matrix · sanitizers · version-drift · CHANGELOG sync · cruft · docs. Returns PASS or BLOCKED, never a vibe.' },
+      { slug:'review',    title:'review',    summary:'Read a diff for the bugs it adds, each proven: the input that breaks, the line, the wrong result. Bugs, questions and nits kept apart.' },
+      { slug:'egress',    title:'egress',    summary:'Every call a project makes to the network, sorted by who asked for it. Checks a no-telemetry claim with file:line.' },
+      { slug:'readme',    title:'readme',    summary:'A README that matches the binary: install, first run, flags and promises checked against the code. No roadmap.' },
     ],
     products: {
       hake:{ codename:'— I — editor', name:'hake', latin:'箱 · hako-edit · the box',

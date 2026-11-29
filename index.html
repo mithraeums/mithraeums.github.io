@@ -862,7 +862,7 @@
 
 <script>
 window.MITH = (function(){
-  const ver = { hake: 'v0.2.1', hako: 'v0.4.3', engine: 'v0.0.6', studio: 'v0.2.1', spel: 'v0.0.1' };
+  const ver = { hake: 'v0.2.2', hako: 'v0.4.4', engine: 'v0.0.6', studio: 'v0.2.2', spel: 'v0.0.1' };
   const repo = {
     edit:    'https://github.com/mithraeums/hako-edit',
     code:    'https://github.com/mithraeums/hako-code',
@@ -893,6 +893,15 @@ window.MITH = (function(){
       open: 'Nothing there needs us: the code, the method, the chain and the weights are GPL-3.0. Anyone can replay the chain, host the model or run their own.',
     },
     releases: [
+      { repo:'hako-code', tag: 'v0.4.4', title:'who said it, and how much is left',
+        body:'On a chat with other hakos, each reply opens with its hako&rsquo;s name in a color of its own, picked by the name so it reads the same in every pane. <code>:usage</code> shows your plan the way your provider reports it: a Claude or ChatGPT plan&rsquo;s 5 hour and weekly windows, Copilot&rsquo;s premium requests, an API key&rsquo;s limits or balance, read from your provider and kept nowhere else; <code>:usage bar</code> puts it in the bar. <code>:remote on</code> stays on until you turn it off, and a sign-in started from the phone finishes on the phone. A turn no longer ends without a word when the model repeats a call, and the other hako&rsquo;s rows reach the phone once.',
+        date:'2026-11-28' },
+      { repo:'hako-studio', tag: 'v0.2.2', title:'a logo on every reply',
+        body:'Each reply wears its provider&rsquo;s logo in the theme&rsquo;s color, so Claude through Nous shows Nous, drawn in the page with nothing fetched. A usage ring in the header shows the fullest limit your plan reports, and a tap lists every window and when it resets. On a phone, a bar along the bottom (chat, recents, files, you), a tighter composer with a round send, and a solid menu. Settings fit in three tabs, themes as a grid of previews.',
+        date:'2026-11-28' },
+      { repo:'hako-edit', tag: 'v0.2.2', title:'library names in color',
+        body:'<code>print</code>, <code>len</code>, <code>printf</code>, <code>console</code> and the rest of each standard library take the theme&rsquo;s type color in nine languages. <code>auto_pairs=1</code> closes brackets and quotes as you type, off by default. A repaint on any SIGWINCH, so a terminal&rsquo;s new palette shows at once, and a cursor from the start in iSh. Thanks to pamperedgenius for the reports behind three of these.',
+        date:'2026-11-28' },
       { repo:'hako-code', tag: 'v0.4.3', title:'talk to it while it works',
         body:'A line sent while a turn runs goes into that turn after the tool it is running, as yours: <code>ctrl-t</code> in the terminal, <code>send now</code> in studio, <code>ctrl-t</code> in hake&rsquo;s Rei pane. Enter still queues it for after. <code>:mode auto</code> from a phone mid-turn takes at once, the waiting call included. A small model&rsquo;s broken tool call no longer gets a chat stuck for good, a write that is only a receipt of an old one is refused, and a local model&rsquo;s tool call no longer starts on screen as text. A page on a chat of several hakos knows which one said what.',
         date:'2026-11-19' },
@@ -1009,9 +1018,9 @@ window.MITH = (function(){
         actions:[['curl install ↗','#install',1,0],['Source ↗',repo.edit,0,1],['Releases',repo.edit+'/releases',0,1]] },
       hako:{ codename:'— II — agent', name:'hako', latin:'箱 · hako-code · the agent',
         status: ver.hako+' · stable', warn:false,
-        desc:'A coding agent in one C file — a <b>~900 KB binary</b> that links libc and nothing else. No Python, no Node, no package manager. Defaults to any installed hako model (<code>hako-sho</code> 3B / <code>hako-koi</code> 7B) — no key, no cloud — and adds 14 cloud providers when you want them. <code>hako --serve</code> puts the same agent in a browser tab; the page is compiled into the binary.',
+        desc:'A coding agent in one C file — a <b>~1 MB binary</b> that links libc and nothing else. No Python, no Node, no package manager. Defaults to any installed hako model (<code>hako-sho</code> 3B / <code>hako-koi</code> 7B) — no key, no cloud — and adds 14 cloud providers when you want them. <code>hako --serve</code> puts the same agent in a browser tab; the page is compiled into the binary.',
         sub:'Code search built in (grep · glob · web_fetch) · diffs before it writes · context that folds instead of running out · skills you can switch on as modes · streaming on every provider · trust-gated tools · sha-verified self-update.',
-        meta:[['CLI','hako'],['VERSION',ver.hako],['SIZE','~900 KB'],['DEPS','libc + curl'],['PROVIDERS','1 local + 14 cloud'],['LICENSE','GPL-3.0']],
+        meta:[['CLI','hako'],['VERSION',ver.hako],['SIZE','~1 MB'],['DEPS','libc + curl'],['PROVIDERS','1 local + 14 cloud'],['LICENSE','GPL-3.0']],
         actions:[['curl install ↗','#install',1,0],['Source ↗',repo.code,0,1],['Browse skills','#skills',0,0]] },
       studio:{ codename:'— III — studio', name:'hako studio', latin:'箱 · hako-studio · the chamber',
         status: ver.studio+' · new', warn:false,
@@ -1072,7 +1081,7 @@ window.MITH = (function(){
       </div>
       <div class="riso-art">
         <img src="assets/art/mithras-giustiniani.png" width="960" height="872" alt="Mithras slaying the bull, after an engraving of the Giustiniani relief, 1636–47">
-        <div class="riso-sticker"><small><b>図 1</b> · THE WHOLE SUITE</small><strong>~1.3 MB</strong><span>three binaries, compiled. They link libc and nothing else.</span><em>hako 927K · hake 314K<br>hakm 109K · 42,117 lines of C</em></div>
+        <div class="riso-sticker"><small><b>図 1</b> · THE WHOLE SUITE</small><strong>~1.4 MB</strong><span>three binaries, compiled. They link libc and nothing else.</span><em>hako 1008K · hake 322K<br>hakm 121K · 44,303 lines of C</em></div>
         <a class="riso-tag tab-link" href="#spelaeum" data-go="spelaeum"><small><b>図 2</b> · ALSO OF THE ORDER</small><strong>Spelaeum</strong><span>an open model, trained by whoever shows up →</span></a>
         <svg class="riso-cross" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M14 0V28M0 14H28" stroke="currentColor" stroke-width="1.5"/></svg>
       </div>

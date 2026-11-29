@@ -52,12 +52,12 @@
 <h2>Suite — three instruments, one chamber</h2>
   <article id="hake">
     <h3>hake <small>箱 · hako-edit · the box</small></h3>
-    <p class="status">— I — editor &nbsp;·&nbsp; v0.2.1 · stable</p>
+    <p class="status">— I — editor &nbsp;·&nbsp; v0.2.2 · stable</p>
     <p>A single-file modal text editor in C99. Vim keys by default, emacs or nano with a flag; language-aware, multi-pane. Embeds the <code>hako</code> agent in a split pane, so you can talk to a model without leaving your file.</p>
     <p class="sub">— Vim, emacs or nano keys · 40+ syntax modes · 20 themes · a live runner pane and a console · OS-aware clipboard · zero runtime deps beyond libc + curl.</p>
     <dl>
       <dt>CLI</dt><dd>hake</dd>
-      <dt>VERSION</dt><dd>v0.2.1</dd>
+      <dt>VERSION</dt><dd>v0.2.2</dd>
       <dt>LANG</dt><dd>C99 single file</dd>
       <dt>THEMES</dt><dd>20</dd>
       <dt>LICENSE</dt><dd>GPL-3.0</dd>
@@ -66,13 +66,13 @@
   </article>
   <article id="hako">
     <h3>hako <small>箱 · hako-code · the agent</small></h3>
-    <p class="status">— II — agent &nbsp;·&nbsp; v0.4.3 · stable</p>
-    <p>A coding agent in one C file — a <b>~900 KB binary</b> that links libc and nothing else. No Python, no Node, no package manager. Defaults to any installed hako model (<code>hako-sho</code> 3B / <code>hako-koi</code> 7B) — no key, no cloud — and adds 14 cloud providers when you want them. <code>hako --serve</code> puts the same agent in a browser tab; the page is compiled into the binary.</p>
+    <p class="status">— II — agent &nbsp;·&nbsp; v0.4.4 · stable</p>
+    <p>A coding agent in one C file — a <b>~1 MB binary</b> that links libc and nothing else. No Python, no Node, no package manager. Defaults to any installed hako model (<code>hako-sho</code> 3B / <code>hako-koi</code> 7B) — no key, no cloud — and adds 14 cloud providers when you want them. <code>hako --serve</code> puts the same agent in a browser tab; the page is compiled into the binary.</p>
     <p class="sub">— Code search built in (grep · glob · web_fetch) · diffs before it writes · context that folds instead of running out · skills you can switch on as modes · streaming on every provider · trust-gated tools · sha-verified self-update.</p>
     <dl>
       <dt>CLI</dt><dd>hako</dd>
-      <dt>VERSION</dt><dd>v0.4.3</dd>
-      <dt>SIZE</dt><dd>~900 KB</dd>
+      <dt>VERSION</dt><dd>v0.4.4</dd>
+      <dt>SIZE</dt><dd>~1 MB</dd>
       <dt>DEPS</dt><dd>libc + curl</dd>
       <dt>PROVIDERS</dt><dd>1 local + 14 cloud</dd>
       <dt>LICENSE</dt><dd>GPL-3.0</dd>
@@ -81,12 +81,12 @@
   </article>
   <article id="hako studio">
     <h3>hako studio <small>箱 · hako-studio · the chamber</small></h3>
-    <p class="status">— III — studio &nbsp;·&nbsp; v0.2.1 · new</p>
+    <p class="status">— III — studio &nbsp;·&nbsp; v0.2.2 · new</p>
     <p>The agent with a face. The same <code>hako.c</code> compiled to WebAssembly, so it runs <b>on your device, in your browser</b> — no install, no account needed, no backend, and nothing proxied through us. Open it hosted, run the container, or serve it from the binary with <code>hako --serve</code>; it is one piece of software in three shapes.</p>
     <p class="sub">— Your key goes straight to the provider · work stays in your browser or a folder you grant · per-folder sessions · files you can save out · themes, model and provider pickers · sign in to drive your terminal sessions from any device, end to end encrypted.</p>
     <dl>
       <dt>OPEN</dt><dd>hako.mithraeum.studio</dd>
-      <dt>VERSION</dt><dd>v0.2.1</dd>
+      <dt>VERSION</dt><dd>v0.2.2</dd>
       <dt>RUNS</dt><dd>browser · docker · hako --serve</dd>
       <dt>BACKEND</dt><dd>none</dd>
       <dt>LICENSE</dt><dd>GPL-3.0</dd>
@@ -151,6 +151,21 @@ brew install mithraeums/tap/hako mithraeums/tap/hake mithraeums/tap/hakm</pre>
 </ul>
 
 <h2 id="releases">Releases — latest from each chamber</h2>
+  <article>
+    <h3>hako-code <small>v0.4.4 · 2026-11-28</small></h3>
+    <p><b>who said it, and how much is left</b></p>
+    <p>On a chat with other hakos, each reply opens with its hako&rsquo;s name in a color of its own, picked by the name so it reads the same in every pane. <code>:usage</code> shows your plan the way your provider reports it: a Claude or ChatGPT plan&rsquo;s 5 hour and weekly windows, Copilot&rsquo;s premium requests, an API key&rsquo;s limits or balance, read from your provider and kept nowhere else; <code>:usage bar</code> puts it in the bar. <code>:remote on</code> stays on until you turn it off, and a sign-in started from the phone finishes on the phone. A turn no longer ends without a word when the model repeats a call, and the other hako&rsquo;s rows reach the phone once.</p>
+  </article>
+  <article>
+    <h3>hako-studio <small>v0.2.2 · 2026-11-28</small></h3>
+    <p><b>a logo on every reply</b></p>
+    <p>Each reply wears its provider&rsquo;s logo in the theme&rsquo;s color, so Claude through Nous shows Nous, drawn in the page with nothing fetched. A usage ring in the header shows the fullest limit your plan reports, and a tap lists every window and when it resets. On a phone, a bar along the bottom (chat, recents, files, you), a tighter composer with a round send, and a solid menu. Settings fit in three tabs, themes as a grid of previews.</p>
+  </article>
+  <article>
+    <h3>hako-edit <small>v0.2.2 · 2026-11-28</small></h3>
+    <p><b>library names in color</b></p>
+    <p><code>print</code>, <code>len</code>, <code>printf</code>, <code>console</code> and the rest of each standard library take the theme&rsquo;s type color in nine languages. <code>auto_pairs=1</code> closes brackets and quotes as you type, off by default. A repaint on any SIGWINCH, so a terminal&rsquo;s new palette shows at once, and a cursor from the start in iSh. Thanks to pamperedgenius for the reports behind three of these.</p>
+  </article>
   <article>
     <h3>hako-code <small>v0.4.3 · 2026-11-19</small></h3>
     <p><b>talk to it while it works</b></p>

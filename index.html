@@ -862,7 +862,7 @@
 
 <script>
 window.MITH = (function(){
-  const ver = { hake: 'v0.2.2', hako: 'v0.4.4', engine: 'v0.0.6', studio: 'v0.2.2', spel: 'v0.0.1' };
+  const ver = { hake: 'v0.2.2', hako: 'v0.4.5', engine: 'v0.0.6', studio: 'v0.2.3', spel: 'v0.0.1' };
   const repo = {
     edit:    'https://github.com/mithraeums/hako-edit',
     code:    'https://github.com/mithraeums/hako-code',
@@ -893,6 +893,12 @@ window.MITH = (function(){
       open: 'Nothing there needs us: the code, the method, the chain and the weights are GPL-3.0. Anyone can replay the chain, host the model or run their own.',
     },
     releases: [
+      { repo:'hako-code', tag: 'v0.4.5', title:'a phone sees the chat so far',
+        body:'<code>:remote on</code> now sends what was said before it was turned on, at the desk or in a chat resumed at start, so a phone&rsquo;s first look at a session is the whole chat, your lines and the replies, instead of an empty page. A turn still running is left to finish. The studio inside <code>hako --serve</code> is v0.2.3.',
+        date:'2026-11-30' },
+      { repo:'hako-studio', tag: 'v0.2.3', title:'a phone that feels like an app',
+        body:'On a phone the menu, the chat&rsquo;s title and the status float over the chat as pills, and the bar along the bottom is a pill off the edges. The chat reads like a messenger: the device&rsquo;s own font with nothing fetched, your lines as bubbles, code still in monospace. The composer is a raised block that stays put as the keyboard opens, and on iOS 26 the bar steps aside for the keyboard. The menu pushes the page aside as a card.',
+        date:'2026-11-30' },
       { repo:'hako-code', tag: 'v0.4.4', title:'who said it, and how much is left',
         body:'On a chat with other hakos, each reply opens with its hako&rsquo;s name in a color of its own, picked by the name so it reads the same in every pane. <code>:usage</code> shows your plan the way your provider reports it: a Claude or ChatGPT plan&rsquo;s 5 hour and weekly windows, Copilot&rsquo;s premium requests, an API key&rsquo;s limits or balance, read from your provider and kept nowhere else; <code>:usage bar</code> puts it in the bar. <code>:remote on</code> stays on until you turn it off, and a sign-in started from the phone finishes on the phone. A turn no longer ends without a word when the model repeats a call, and the other hako&rsquo;s rows reach the phone once.',
         date:'2026-11-28' },
@@ -1081,7 +1087,7 @@ window.MITH = (function(){
       </div>
       <div class="riso-art">
         <img src="assets/art/mithras-giustiniani.png" width="960" height="872" alt="Mithras slaying the bull, after an engraving of the Giustiniani relief, 1636–47">
-        <div class="riso-sticker"><small><b>図 1</b> · THE WHOLE SUITE</small><strong>~1.4 MB</strong><span>three binaries, compiled. They link libc and nothing else.</span><em>hako 1008K · hake 322K<br>hakm 121K · 44,303 lines of C</em></div>
+        <div class="riso-sticker"><small><b>図 1</b> · THE WHOLE SUITE</small><strong>~1.4 MB</strong><span>three binaries, compiled. They link libc and nothing else.</span><em>hako 1020K · hake 322K<br>hakm 121K · 44,352 lines of C</em></div>
         <a class="riso-tag tab-link" href="#spelaeum" data-go="spelaeum"><small><b>図 2</b> · ALSO OF THE ORDER</small><strong>Spelaeum</strong><span>an open model, trained by whoever shows up →</span></a>
         <svg class="riso-cross" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M14 0V28M0 14H28" stroke="currentColor" stroke-width="1.5"/></svg>
       </div>

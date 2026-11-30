@@ -66,12 +66,12 @@
   </article>
   <article id="hako">
     <h3>hako <small>箱 · hako-code · the agent</small></h3>
-    <p class="status">— II — agent &nbsp;·&nbsp; v0.4.4 · stable</p>
+    <p class="status">— II — agent &nbsp;·&nbsp; v0.4.5 · stable</p>
     <p>A coding agent in one C file — a <b>~1 MB binary</b> that links libc and nothing else. No Python, no Node, no package manager. Defaults to any installed hako model (<code>hako-sho</code> 3B / <code>hako-koi</code> 7B) — no key, no cloud — and adds 14 cloud providers when you want them. <code>hako --serve</code> puts the same agent in a browser tab; the page is compiled into the binary.</p>
     <p class="sub">— Code search built in (grep · glob · web_fetch) · diffs before it writes · context that folds instead of running out · skills you can switch on as modes · streaming on every provider · trust-gated tools · sha-verified self-update.</p>
     <dl>
       <dt>CLI</dt><dd>hako</dd>
-      <dt>VERSION</dt><dd>v0.4.4</dd>
+      <dt>VERSION</dt><dd>v0.4.5</dd>
       <dt>SIZE</dt><dd>~1 MB</dd>
       <dt>DEPS</dt><dd>libc + curl</dd>
       <dt>PROVIDERS</dt><dd>1 local + 14 cloud</dd>
@@ -81,12 +81,12 @@
   </article>
   <article id="hako studio">
     <h3>hako studio <small>箱 · hako-studio · the chamber</small></h3>
-    <p class="status">— III — studio &nbsp;·&nbsp; v0.2.2 · new</p>
+    <p class="status">— III — studio &nbsp;·&nbsp; v0.2.3 · new</p>
     <p>The agent with a face. The same <code>hako.c</code> compiled to WebAssembly, so it runs <b>on your device, in your browser</b> — no install, no account needed, no backend, and nothing proxied through us. Open it hosted, run the container, or serve it from the binary with <code>hako --serve</code>; it is one piece of software in three shapes.</p>
     <p class="sub">— Your key goes straight to the provider · work stays in your browser or a folder you grant · per-folder sessions · files you can save out · themes, model and provider pickers · sign in to drive your terminal sessions from any device, end to end encrypted.</p>
     <dl>
       <dt>OPEN</dt><dd>hako.mithraeum.studio</dd>
-      <dt>VERSION</dt><dd>v0.2.2</dd>
+      <dt>VERSION</dt><dd>v0.2.3</dd>
       <dt>RUNS</dt><dd>browser · docker · hako --serve</dd>
       <dt>BACKEND</dt><dd>none</dd>
       <dt>LICENSE</dt><dd>GPL-3.0</dd>
@@ -151,6 +151,16 @@ brew install mithraeums/tap/hako mithraeums/tap/hake mithraeums/tap/hakm</pre>
 </ul>
 
 <h2 id="releases">Releases — latest from each chamber</h2>
+  <article>
+    <h3>hako-code <small>v0.4.5 · 2026-11-30</small></h3>
+    <p><b>a phone sees the chat so far</b></p>
+    <p><code>:remote on</code> now sends what was said before it was turned on, at the desk or in a chat resumed at start, so a phone&rsquo;s first look at a session is the whole chat, your lines and the replies, instead of an empty page. A turn still running is left to finish. The studio inside <code>hako --serve</code> is v0.2.3.</p>
+  </article>
+  <article>
+    <h3>hako-studio <small>v0.2.3 · 2026-11-30</small></h3>
+    <p><b>a phone that feels like an app</b></p>
+    <p>On a phone the menu, the chat&rsquo;s title and the status float over the chat as pills, and the bar along the bottom is a pill off the edges. The chat reads like a messenger: the device&rsquo;s own font with nothing fetched, your lines as bubbles, code still in monospace. The composer is a raised block that stays put as the keyboard opens, and on iOS 26 the bar steps aside for the keyboard. The menu pushes the page aside as a card.</p>
+  </article>
   <article>
     <h3>hako-code <small>v0.4.4 · 2026-11-28</small></h3>
     <p><b>who said it, and how much is left</b></p>

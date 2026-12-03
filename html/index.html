@@ -66,13 +66,13 @@
   </article>
   <article id="hako">
     <h3>hako <small>箱 · hako-code · the agent</small></h3>
-    <p class="status">— II — agent &nbsp;·&nbsp; v0.4.5 · stable</p>
-    <p>A coding agent in one C file — a <b>~1 MB binary</b> that links libc and nothing else. No Python, no Node, no package manager. Defaults to any installed hako model (<code>hako-sho</code> 3B / <code>hako-koi</code> 7B) — no key, no cloud — and adds 14 cloud providers when you want them. <code>hako --serve</code> puts the same agent in a browser tab; the page is compiled into the binary.</p>
+    <p class="status">— II — agent &nbsp;·&nbsp; v0.4.6 · stable</p>
+    <p>A coding agent in one C file — an <b>~800 KB binary</b> that links libc and nothing else. No Python, no Node, no package manager. Defaults to any installed hako model (<code>hako-sho</code> 3B / <code>hako-koi</code> 7B) — no key, no cloud — and adds 14 cloud providers when you want them. <code>hako --serve</code> puts the same agent in a browser tab; the page is compiled into the binary.</p>
     <p class="sub">— Code search built in (grep · glob · web_fetch) · diffs before it writes · context that folds instead of running out · skills you can switch on as modes · streaming on every provider · trust-gated tools · sha-verified self-update.</p>
     <dl>
       <dt>CLI</dt><dd>hako</dd>
-      <dt>VERSION</dt><dd>v0.4.5</dd>
-      <dt>SIZE</dt><dd>~1 MB</dd>
+      <dt>VERSION</dt><dd>v0.4.6</dd>
+      <dt>SIZE</dt><dd>~800 KB</dd>
       <dt>DEPS</dt><dd>libc + curl</dd>
       <dt>PROVIDERS</dt><dd>1 local + 14 cloud</dd>
       <dt>LICENSE</dt><dd>GPL-3.0</dd>
@@ -81,12 +81,12 @@
   </article>
   <article id="hako studio">
     <h3>hako studio <small>箱 · hako-studio · the chamber</small></h3>
-    <p class="status">— III — studio &nbsp;·&nbsp; v0.2.3 · new</p>
+    <p class="status">— III — studio &nbsp;·&nbsp; v0.2.4 · new</p>
     <p>The agent with a face. The same <code>hako.c</code> compiled to WebAssembly, so it runs <b>on your device, in your browser</b> — no install, no account needed, no backend, and nothing proxied through us. Open it hosted, run the container, or serve it from the binary with <code>hako --serve</code>; it is one piece of software in three shapes.</p>
     <p class="sub">— Your key goes straight to the provider · work stays in your browser or a folder you grant · per-folder sessions · files you can save out · themes, model and provider pickers · sign in to drive your terminal sessions from any device, end to end encrypted.</p>
     <dl>
       <dt>OPEN</dt><dd>hako.mithraeum.studio</dd>
-      <dt>VERSION</dt><dd>v0.2.3</dd>
+      <dt>VERSION</dt><dd>v0.2.4</dd>
       <dt>RUNS</dt><dd>browser · docker · hako --serve</dd>
       <dt>BACKEND</dt><dd>none</dd>
       <dt>LICENSE</dt><dd>GPL-3.0</dd>
@@ -101,7 +101,7 @@
     <dl>
       <dt>CLI</dt><dd>hakm</dd>
       <dt>LIVE</dt><dd>hako-sho · hako-koi</dd>
-      <dt>ENGINE</dt><dd>v0.0.6</dd>
+      <dt>ENGINE</dt><dd>v0.0.11</dd>
       <dt>TIERS</dt><dd>mini · mid · max</dd>
       <dt>LICENSE</dt><dd>GPL-3.0</dd>
     </dl>
@@ -151,6 +151,21 @@ brew install mithraeums/tap/hako mithraeums/tap/hake mithraeums/tap/hakm</pre>
 </ul>
 
 <h2 id="releases">Releases — latest from each chamber</h2>
+  <article>
+    <h3>hako-code <small>v0.4.6 · 2026-12-03</small></h3>
+    <p><b>hako on Windows, for real</b></p>
+    <p>On Windows hako runs as it does everywhere else: the bar, menus by arrow, color and markdown, <code>:remote on</code> for your phone, and local models through <code>hakm.exe</code>. Stopping a local model keeps the engine and the chat it has read (engine v0.0.11), so the next turn starts in seconds, and a reply that loops keeps one copy. A <code>ctrl+c</code> at an empty prompt no longer cancels the next message, and the studio page inside hako is gzipped, so hako is about a fifth smaller.</p>
+  </article>
+  <article>
+    <h3>hako-studio <small>v0.2.4 · 2026-12-03</small></h3>
+    <p><b>a session that picks up again</b></p>
+    <p>When your computer&rsquo;s link to the relay drops and comes back, a code session picks up where it left off, the end of a running turn included, where it used to go quiet. Read aloud on an iPhone speaks at the first tap, a reply wears its hako&rsquo;s name from the first word, and a Windows session is listed by its folder. The relay caps passkeys at 16 an account and counts an IPv6 /64 as one address.</p>
+  </article>
+  <article>
+    <h3>hako <small>engine v0.0.11 · 2026-12-03</small></h3>
+    <p><b>ahead of llama.cpp, and on Windows</b></p>
+    <p>Prompts read three to five times faster than v0.0.6, ahead of llama.cpp on the same file and CPU (Qwen3 0.6B q8_0 on a 4-core i3: <b>236 tok/s</b> against 213 for a 512-token prompt), and hako-sho writes 12.6 tok/s. <code>hakm.exe</code> runs on Windows (<code>irm https://mithraeums.github.io/hakm.ps1 | iex</code>). A stop ends the turn and keeps the model and its cache, and a reply that loops is cut to one copy.</p>
+  </article>
   <article>
     <h3>hako-code <small>v0.4.5 · 2026-11-30</small></h3>
     <p><b>a phone sees the chat so far</b></p>

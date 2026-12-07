@@ -862,7 +862,7 @@
 
 <script>
 window.MITH = (function(){
-  const ver = { hake: 'v0.2.2', hako: 'v0.4.6', engine: 'v0.0.11', studio: 'v0.2.4', spel: 'v0.0.1' };
+  const ver = { hake: 'v0.2.2', hako: 'v0.4.7', engine: 'v0.0.12', studio: 'v0.2.5', spel: 'v0.0.2' };
   const repo = {
     edit:    'https://github.com/mithraeums/hako-edit',
     code:    'https://github.com/mithraeums/hako-code',
@@ -893,13 +893,19 @@ window.MITH = (function(){
       open: 'Nothing there needs us: the code, the method, the chain and the weights are GPL-3.0. Anyone can replay the chain, host the model or run their own.',
     },
     releases: [
-      { repo:'hako-code', tag: 'v0.4.6', title:'hako on Windows, for real',
-        body:'On Windows hako runs as it does everywhere else: the bar, menus by arrow, color and markdown, <code>:remote on</code> for your phone, and local models through <code>hakm.exe</code>. Stopping a local model keeps the engine and the chat it has read (engine v0.0.11), so the next turn starts in seconds, and a reply that loops keeps one copy. A <code>ctrl+c</code> at an empty prompt no longer cancels the next message, and the studio page inside hako is gzipped, so hako is about a fifth smaller.',
-        date:'2026-12-03' },
-      { repo:'hako-studio', tag: 'v0.2.4', title:'a session that picks up again',
-        body:'When your computer&rsquo;s link to the relay drops and comes back, a code session picks up where it left off, the end of a running turn included, where it used to go quiet. Read aloud on an iPhone speaks at the first tap, a reply wears its hako&rsquo;s name from the first word, and a Windows session is listed by its folder. The relay caps passkeys at 16 an account and counts an IPv6 /64 as one address.',
-        date:'2026-12-03' },
-      { repo:'hako', tag: 'engine ' + ver.engine, title:'ahead of llama.cpp, and on Windows',
+      { repo:'hako-code', tag: 'v0.4.7', title:'chats that hold, runs that finish',
+        body:'A cloud model gets up to 100 tool steps a turn and writes a big file in one reply, and hako says when your plan&rsquo;s window passes 80 and 90 percent and when a rate limit lifts. With a ChatGPT sign-in, a task runs to the end instead of stopping after each step. Studio on your computer and on your phone shows the chat hako picked back up, view all lists every folder&rsquo;s chats, and a message sent as your phone&rsquo;s network drops arrives once. Underneath: files written whole or not at all, a local model that no longer stalls after hundreds of turns, and what the fuzzer and the sanitizers found, fixed.',
+        date:'2026-12-06' },
+      { repo:'hako-studio', tag: 'v0.2.5', title:'snappy over the relay, chats that stay put',
+        body:'Over a phone&rsquo;s connection a code session opens in a fraction of a second, what you send shows the moment you send it, and a message sent as the network drops goes again and arrives once. New chat starts a new chat, each folder keeps its own, view all lists every folder&rsquo;s chats, a chat opened mid-reply or after a reconnect is shown whole, and a line after a long quiet has the time above it.',
+        date:'2026-12-06' },
+      { repo:'spelaeum', tag: 'spelaeum ' + ver.spel, title:'the round judged as one',
+        body:'Spelaeum trains one open model on many machines, round by round. A round is now judged as one: the block is the mean of its jobs, and it goes in when the gain clears the difficulty and is at least twice its standard error, since one short job was too small to judge alone. A trainer can send up to four jobs a round, deltas and blocks are packed to a quarter of the size, the page installs to a home screen, and a progress page on Hugging Face redraws the loss and what the model writes after every block.',
+        date:'2026-12-06' },
+      { repo:'hako', tag: 'engine ' + ver.engine, title:'inside an iPhone app',
+        body:'iOS lets no app start another program, so <code>hakm --serve</code>&rsquo;s loop is now a library call an app links, with the same wire and frames. On an iPhone 12 Pro Max, hako-sho writes <b>12 to 12.8 tok/s</b> on all six cores and reads a prompt at 45 tok/s, in about 140 MB of app memory. The chat is saved, so an app the system closes picks up without reading it again, and weights the phone took back come in from storage in about 1.6 s.',
+        date:'2026-12-06' },
+      { repo:'hako', tag: 'engine v0.0.11', title:'ahead of llama.cpp, and on Windows',
         body:'Prompts read three to five times faster than v0.0.6, ahead of llama.cpp on the same file and CPU (Qwen3 0.6B q8_0 on a 4-core i3: <b>236 tok/s</b> against 213 for a 512-token prompt), and hako-sho writes 12.6 tok/s. <code>hakm.exe</code> runs on Windows (<code>irm https://mithraeums.github.io/hakm.ps1 | iex</code>). A stop ends the turn and keeps the model and its cache, and a reply that loops is cut to one copy.',
         date:'2026-12-03' },
       { repo:'hako-code', tag: 'v0.4.5', title:'a phone sees the chat so far',
@@ -1035,7 +1041,7 @@ window.MITH = (function(){
         status: ver.hako+' · stable', warn:false,
         desc:'A coding agent in one C file — an <b>~800 KB binary</b> that links libc and nothing else. No Python, no Node, no package manager. Defaults to any installed hako model (<code>hako-sho</code> 3B / <code>hako-koi</code> 7B) — no key, no cloud — and adds 14 cloud providers when you want them. <code>hako --serve</code> puts the same agent in a browser tab; the page is compiled into the binary.',
         sub:'Code search built in (grep · glob · web_fetch) · diffs before it writes · context that folds instead of running out · skills you can switch on as modes · streaming on every provider · trust-gated tools · sha-verified self-update.',
-        meta:[['CLI','hako'],['VERSION',ver.hako],['SIZE','~800 KB'],['DEPS','libc + curl'],['PROVIDERS','1 local + 14 cloud'],['LICENSE','GPL-3.0']],
+        meta:[['CLI','hako'],['VERSION',ver.hako],['SIZE','~850 KB'],['DEPS','libc + curl'],['PROVIDERS','1 local + 14 cloud'],['LICENSE','GPL-3.0']],
         actions:[['curl install ↗','#install',1,0],['Source ↗',repo.code,0,1],['Browse skills','#skills',0,0]] },
       studio:{ codename:'— III — studio', name:'hako studio', latin:'箱 · hako-studio · the chamber',
         status: ver.studio+' · new', warn:false,

@@ -66,13 +66,13 @@
   </article>
   <article id="hako">
     <h3>hako <small>箱 · hako-code · the agent</small></h3>
-    <p class="status">— II — agent &nbsp;·&nbsp; v0.4.6 · stable</p>
+    <p class="status">— II — agent &nbsp;·&nbsp; v0.4.7 · stable</p>
     <p>A coding agent in one C file — an <b>~800 KB binary</b> that links libc and nothing else. No Python, no Node, no package manager. Defaults to any installed hako model (<code>hako-sho</code> 3B / <code>hako-koi</code> 7B) — no key, no cloud — and adds 14 cloud providers when you want them. <code>hako --serve</code> puts the same agent in a browser tab; the page is compiled into the binary.</p>
     <p class="sub">— Code search built in (grep · glob · web_fetch) · diffs before it writes · context that folds instead of running out · skills you can switch on as modes · streaming on every provider · trust-gated tools · sha-verified self-update.</p>
     <dl>
       <dt>CLI</dt><dd>hako</dd>
-      <dt>VERSION</dt><dd>v0.4.6</dd>
-      <dt>SIZE</dt><dd>~800 KB</dd>
+      <dt>VERSION</dt><dd>v0.4.7</dd>
+      <dt>SIZE</dt><dd>~850 KB</dd>
       <dt>DEPS</dt><dd>libc + curl</dd>
       <dt>PROVIDERS</dt><dd>1 local + 14 cloud</dd>
       <dt>LICENSE</dt><dd>GPL-3.0</dd>
@@ -81,12 +81,12 @@
   </article>
   <article id="hako studio">
     <h3>hako studio <small>箱 · hako-studio · the chamber</small></h3>
-    <p class="status">— III — studio &nbsp;·&nbsp; v0.2.4 · new</p>
+    <p class="status">— III — studio &nbsp;·&nbsp; v0.2.5 · new</p>
     <p>The agent with a face. The same <code>hako.c</code> compiled to WebAssembly, so it runs <b>on your device, in your browser</b> — no install, no account needed, no backend, and nothing proxied through us. Open it hosted, run the container, or serve it from the binary with <code>hako --serve</code>; it is one piece of software in three shapes.</p>
     <p class="sub">— Your key goes straight to the provider · work stays in your browser or a folder you grant · per-folder sessions · files you can save out · themes, model and provider pickers · sign in to drive your terminal sessions from any device, end to end encrypted.</p>
     <dl>
       <dt>OPEN</dt><dd>hako.mithraeum.studio</dd>
-      <dt>VERSION</dt><dd>v0.2.4</dd>
+      <dt>VERSION</dt><dd>v0.2.5</dd>
       <dt>RUNS</dt><dd>browser · docker · hako --serve</dd>
       <dt>BACKEND</dt><dd>none</dd>
       <dt>LICENSE</dt><dd>GPL-3.0</dd>
@@ -101,7 +101,7 @@
     <dl>
       <dt>CLI</dt><dd>hakm</dd>
       <dt>LIVE</dt><dd>hako-sho · hako-koi</dd>
-      <dt>ENGINE</dt><dd>v0.0.11</dd>
+      <dt>ENGINE</dt><dd>v0.0.12</dd>
       <dt>TIERS</dt><dd>mini · mid · max</dd>
       <dt>LICENSE</dt><dd>GPL-3.0</dd>
     </dl>
@@ -152,14 +152,24 @@ brew install mithraeums/tap/hako mithraeums/tap/hake mithraeums/tap/hakm</pre>
 
 <h2 id="releases">Releases — latest from each chamber</h2>
   <article>
-    <h3>hako-code <small>v0.4.6 · 2026-12-03</small></h3>
-    <p><b>hako on Windows, for real</b></p>
-    <p>On Windows hako runs as it does everywhere else: the bar, menus by arrow, color and markdown, <code>:remote on</code> for your phone, and local models through <code>hakm.exe</code>. Stopping a local model keeps the engine and the chat it has read (engine v0.0.11), so the next turn starts in seconds, and a reply that loops keeps one copy. A <code>ctrl+c</code> at an empty prompt no longer cancels the next message, and the studio page inside hako is gzipped, so hako is about a fifth smaller.</p>
+    <h3>hako-code <small>v0.4.7 · 2026-12-06</small></h3>
+    <p><b>chats that hold, runs that finish</b></p>
+    <p>A cloud model gets up to 100 tool steps a turn and writes a big file in one reply, and hako says when your plan&rsquo;s window passes 80 and 90 percent and when a rate limit lifts. With a ChatGPT sign-in, a task runs to the end instead of stopping after each step. Studio on your computer and on your phone shows the chat hako picked back up, view all lists every folder&rsquo;s chats, and a message sent as your phone&rsquo;s network drops arrives once. Underneath: files written whole or not at all, a local model that no longer stalls after hundreds of turns, and what the fuzzer and the sanitizers found, fixed.</p>
   </article>
   <article>
-    <h3>hako-studio <small>v0.2.4 · 2026-12-03</small></h3>
-    <p><b>a session that picks up again</b></p>
-    <p>When your computer&rsquo;s link to the relay drops and comes back, a code session picks up where it left off, the end of a running turn included, where it used to go quiet. Read aloud on an iPhone speaks at the first tap, a reply wears its hako&rsquo;s name from the first word, and a Windows session is listed by its folder. The relay caps passkeys at 16 an account and counts an IPv6 /64 as one address.</p>
+    <h3>hako-studio <small>v0.2.5 · 2026-12-06</small></h3>
+    <p><b>snappy over the relay, chats that stay put</b></p>
+    <p>Over a phone&rsquo;s connection a code session opens in a fraction of a second, what you send shows the moment you send it, and a message sent as the network drops goes again and arrives once. New chat starts a new chat, each folder keeps its own, view all lists every folder&rsquo;s chats, a chat opened mid-reply or after a reconnect is shown whole, and a line after a long quiet has the time above it.</p>
+  </article>
+  <article>
+    <h3>spelaeum <small>spelaeum v0.0.2 · 2026-12-06</small></h3>
+    <p><b>the round judged as one</b></p>
+    <p>Spelaeum trains one open model on many machines, round by round. A round is now judged as one: the block is the mean of its jobs, and it goes in when the gain clears the difficulty and is at least twice its standard error, since one short job was too small to judge alone. A trainer can send up to four jobs a round, deltas and blocks are packed to a quarter of the size, the page installs to a home screen, and a progress page on Hugging Face redraws the loss and what the model writes after every block.</p>
+  </article>
+  <article>
+    <h3>hako <small>engine v0.0.12 · 2026-12-06</small></h3>
+    <p><b>inside an iPhone app</b></p>
+    <p>iOS lets no app start another program, so <code>hakm --serve</code>&rsquo;s loop is now a library call an app links, with the same wire and frames. On an iPhone 12 Pro Max, hako-sho writes <b>12 to 12.8 tok/s</b> on all six cores and reads a prompt at 45 tok/s, in about 140 MB of app memory. The chat is saved, so an app the system closes picks up without reading it again, and weights the phone took back come in from storage in about 1.6 s.</p>
   </article>
   <article>
     <h3>hako <small>engine v0.0.11 · 2026-12-03</small></h3>
@@ -351,7 +361,7 @@ brew install mithraeums/tap/hako mithraeums/tap/hake mithraeums/tap/hakm</pre>
   <dt>Credit, counted in work</dt><dd>Every job that passes its check is recorded in the chain under its trainer&rsquo;s key. Seven grades, Corax to Pater, each ten times the last.</dd>
 </dl>
 <p>Nothing there needs us: the code, the method, the chain and the weights are GPL-3.0. Anyone can replay the chain, host the model or run their own.</p>
-<p class="actions"><a href="https://spelaeum.mithraeum.studio" target="_blank" rel="noopener">Enter the cave ↗</a> &nbsp;·&nbsp; <a href="https://github.com/mithraeums/spelaeum" target="_blank" rel="noopener">Source ↗</a> &nbsp;·&nbsp; <a href="https://huggingface.co/datasets/mithraeum/spelaeum" target="_blank" rel="noopener">The mirror ↗</a> &nbsp;·&nbsp; spelaeum v0.0.1</p>
+<p class="actions"><a href="https://spelaeum.mithraeum.studio" target="_blank" rel="noopener">Enter the cave ↗</a> &nbsp;·&nbsp; <a href="https://github.com/mithraeums/spelaeum" target="_blank" rel="noopener">Source ↗</a> &nbsp;·&nbsp; <a href="https://huggingface.co/datasets/mithraeum/spelaeum" target="_blank" rel="noopener">The mirror ↗</a> &nbsp;·&nbsp; spelaeum v0.0.2</p>
 
 <footer>
   <p>© MMXXVI · ordo mithraeum · <a href="../LICENSE">GPL-3.0</a> · <a href="../privacy">privacy</a> · BUILD 2026-10-29</p>

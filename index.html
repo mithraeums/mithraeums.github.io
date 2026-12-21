@@ -16,7 +16,7 @@
 <meta property="og:site_name" content="Mithraeum" />
 <meta property="og:url" content="https://mithraeum.studio/" />
 <meta property="og:title" content="Mithraeum — tools for the inner chamber" />
-<meta property="og:description" content="An editor, an agent, a browser workspace and a model engine, in C. The whole suite is about 1.2 MB and links libc and nothing else." />
+<meta property="og:description" content="An editor, an agent, a browser workspace and a model engine, in C. The whole suite is about 1.4 MB and links libc and nothing else." />
 <meta property="og:image" content="https://mithraeum.studio/assets/og.png" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
@@ -681,6 +681,7 @@
   .slim-foot em { font-family: 'EB Garamond', Georgia, 'Times New Roman', serif; font-style: italic; color: var(--gold); letter-spacing: 0.04em; text-transform: none; font-size: 12px; }
   .slim-foot .sep { color: var(--stone); }
   .slim-foot .grow { margin-left: auto; }
+  @media (max-width: 1200px) { .slim-foot .hide-lg { display: none; } }
   @media (max-width: 1000px) { .slim-foot .hide-md { display: none; } }
   @media (max-width: 640px) {
     :root { --footh: 40px; }
@@ -862,7 +863,7 @@
 
 <script>
 window.MITH = (function(){
-  const ver = { hake: 'v0.2.2', hako: 'v0.4.7', engine: 'v0.0.12', studio: 'v0.2.5', spel: 'v0.0.2' };
+  const ver = { hake: 'v0.2.3', hako: 'v0.4.8', engine: 'v0.0.13', studio: 'v0.2.6', spel: 'v0.0.4' };
   const repo = {
     edit:    'https://github.com/mithraeums/hako-edit',
     code:    'https://github.com/mithraeums/hako-code',
@@ -893,16 +894,34 @@ window.MITH = (function(){
       open: 'Nothing there needs us: the code, the method, the chain and the weights are GPL-3.0. Anyone can replay the chain, host the model or run their own.',
     },
     releases: [
+      { repo:'hako-code', tag: ver.hako, title:'a plan that lasts, lines that stand out',
+        body:'Claude through Nous or OpenRouter is prompt cached now: hako marked nothing on that wire, so every tool step paid for the whole chat again, and one Opus turn of 27 tool calls took 94 percent of a Nous Plus day. A reply through a router, or from GPT-6, gets 32,000 tokens instead of about 4,000, so a long answer or a big file comes in one piece. Your lines stand apart from hako&rsquo;s, bold on a band a shade off your terminal&rsquo;s ground, and in a terminal that does not say its colors the band follows the Mac&rsquo;s light or dark look. GitHub Models works again on its new host, <code>hako --update</code> updates, and on Windows <code>hako.exe</code> starts on a stock install, in one line: <code>irm https://mithraeums.github.io/hako.ps1 | iex</code>. Nix too, with <code>nix run github:mithraeums/hako-code</code>.',
+        date:'2026-12-20' },
+      { repo:'hako-studio', tag: ver.studio, title:'find in the chat, and hear it through',
+        body:'Find in this chat: the magnifier, or ctrl+f, counts the matches and steps back through them, newest first. Read aloud sits under each reply and reads from there to the end of the chat, so a turn that came in pieces is heard in one go, and on Android it shows as a player on the lock screen. A phone that changes networks picks the chat up the moment it is back in front instead of 24 seconds later, a reply is drawn as markdown while it streams so nothing jumps when it ends, and copy under each reply takes it whole. The page runs the agent from a named hako-code release, checked by its sha256, so a code push no longer changes it.',
+        date:'2026-12-20' },
+      { repo:'hako-edit', tag: ver.hake, title:'code inside the editor, and on Windows',
+        body:'hake starts in a Windows console now, conhost or Windows Terminal, in full color, with the code pane running hako and <code>:run</code> running your line: neither had ever worked there. One line installs it: <code>irm https://mithraeums.github.io/hake.ps1 | iex</code>. The agent pane is called code, and <code>ctrl-]</code> in any key mode takes your selection, or the file and line, into it. What code writes lands in the open buffer as it writes, merged line by line with your cursor kept. Vim gains <code>f</code> and <code>t</code> with <code>;</code>, macros and <code>gcc</code>; emacs a kill ring with <code>M-y</code>; nano comments, indents and macros.',
+        date:'2026-12-20' },
       { repo:'hako-code', tag: 'v0.4.7', title:'chats that hold, runs that finish',
         body:'A cloud model gets up to 100 tool steps a turn and writes a big file in one reply, and hako says when your plan&rsquo;s window passes 80 and 90 percent and when a rate limit lifts. With a ChatGPT sign-in, a task runs to the end instead of stopping after each step. Studio on your computer and on your phone shows the chat hako picked back up, view all lists every folder&rsquo;s chats, and a message sent as your phone&rsquo;s network drops arrives once. Underneath: files written whole or not at all, a local model that no longer stalls after hundreds of turns, and what the fuzzer and the sanitizers found, fixed.',
         date:'2026-12-06' },
       { repo:'hako-studio', tag: 'v0.2.5', title:'snappy over the relay, chats that stay put',
         body:'Over a phone&rsquo;s connection a code session opens in a fraction of a second, what you send shows the moment you send it, and a message sent as the network drops goes again and arrives once. New chat starts a new chat, each folder keeps its own, view all lists every folder&rsquo;s chats, a chat opened mid-reply or after a reconnect is shown whole, and a line after a long quiet has the time above it.',
         date:'2026-12-06' },
-      { repo:'spelaeum', tag: 'spelaeum ' + ver.spel, title:'the round judged as one',
+      { repo:'spelaeum', tag: 'spelaeum ' + ver.spel, title:'a deploy that goes all the way',
+        body:'A deploy no longer stops halfway. The coordinator&rsquo;s fresh build used to throw away the page&rsquo;s trainer before it could be installed, so the page now travels in a folder of its own that the build never touches. A new test builds what a deploy sends exactly as the coordinator does, and fails if the page is missing afterward. The coordinator has run this build since 2026-12-10.',
+        date:'2026-12-20' },
+      { repo:'spelaeum', tag: 'spelaeum v0.0.3', title:'built on a released engine, and no other',
+        body:'Spelaeum and the hako engine ship apart now, so a deploy builds on the engine release Spelaeum names in <code>engine.pin</code>, checked by its sum, and never on a working copy where an edit not yet pushed could slip in. The release comes from a local copy of its tag or from GitHub, and one with any other sum is refused, with nothing left behind to build from. The page&rsquo;s trainer is built on it too, so a browser tab and the coordinator train on the same released engine, v0.0.13 today.',
+        date:'2026-12-10' },
+      { repo:'spelaeum', tag: 'spelaeum v0.0.2', title:'the round judged as one',
         body:'Spelaeum trains one open model on many machines, round by round. A round is now judged as one: the block is the mean of its jobs, and it goes in when the gain clears the difficulty and is at least twice its standard error, since one short job was too small to judge alone. A trainer can send up to four jobs a round, deltas and blocks are packed to a quarter of the size, the page installs to a home screen, and a progress page on Hugging Face redraws the loss and what the model writes after every block.',
         date:'2026-12-06' },
-      { repo:'hako', tag: 'engine ' + ver.engine, title:'inside an iPhone app',
+      { repo:'hako', tag: 'engine ' + ver.engine, title:'built for the Mac without a Mac, and it names its wire',
+        body:'The Mac engine is built by zig on Linux now: three slices joined into one universal binary as Apple&rsquo;s own tool lays one out, the Apple silicon one signed as macOS requires, each asking only for the oldest macOS its chip ran (11 on Apple silicon, 10.15 on Intel). <code>hakm --version</code> names the serve wire it speaks, so hako can say plainly when an engine and an agent no longer match, now that the two ship apart. The trainer builds for the browser again, as Spelaeum&rsquo;s page needs.',
+        date:'2026-12-10' },
+      { repo:'hako', tag: 'engine v0.0.12', title:'inside an iPhone app',
         body:'iOS lets no app start another program, so <code>hakm --serve</code>&rsquo;s loop is now a library call an app links, with the same wire and frames. On an iPhone 12 Pro Max, hako-sho writes <b>12 to 12.8 tok/s</b> on all six cores and reads a prompt at 45 tok/s, in about 140 MB of app memory. The chat is saved, so an app the system closes picks up without reading it again, and weights the phone took back come in from storage in about 1.6 s.',
         date:'2026-12-06' },
       { repo:'hako', tag: 'engine v0.0.11', title:'ahead of llama.cpp, and on Windows',
@@ -1039,7 +1058,7 @@ window.MITH = (function(){
         actions:[['curl install ↗','#install',1,0],['Source ↗',repo.edit,0,1],['Releases',repo.edit+'/releases',0,1]] },
       hako:{ codename:'— II — agent', name:'hako', latin:'箱 · hako-code · the agent',
         status: ver.hako+' · stable', warn:false,
-        desc:'A coding agent in one C file — an <b>~800 KB binary</b> that links libc and nothing else. No Python, no Node, no package manager. Defaults to any installed hako model (<code>hako-sho</code> 3B / <code>hako-koi</code> 7B) — no key, no cloud — and adds 14 cloud providers when you want them. <code>hako --serve</code> puts the same agent in a browser tab; the page is compiled into the binary.',
+        desc:'A coding agent in one C file — an <b>~850 KB binary</b> that links libc and nothing else. No Python, no Node, no package manager. Defaults to any installed hako model (<code>hako-sho</code> 3B / <code>hako-koi</code> 7B) — no key, no cloud — and adds 14 cloud providers when you want them. <code>hako --serve</code> puts the same agent in a browser tab; the page is compiled into the binary.',
         sub:'Code search built in (grep · glob · web_fetch) · diffs before it writes · context that folds instead of running out · skills you can switch on as modes · streaming on every provider · trust-gated tools · sha-verified self-update.',
         meta:[['CLI','hako'],['VERSION',ver.hako],['SIZE','~850 KB'],['DEPS','libc + curl'],['PROVIDERS','1 local + 14 cloud'],['LICENSE','GPL-3.0']],
         actions:[['curl install ↗','#install',1,0],['Source ↗',repo.code,0,1],['Browse skills','#skills',0,0]] },
@@ -1102,7 +1121,7 @@ window.MITH = (function(){
       </div>
       <div class="riso-art">
         <img src="assets/art/mithras-giustiniani.png" width="960" height="872" alt="Mithras slaying the bull, after an engraving of the Giustiniani relief, 1636–47">
-        <div class="riso-sticker"><small><b>図 1</b> · THE WHOLE SUITE</small><strong>~1.2 MB</strong><span>three binaries, compiled. They link libc and nothing else.</span><em>hako 805K · hake 322K<br>hakm 146K · 46,085 lines of C</em></div>
+        <div class="riso-sticker"><small><b>図 1</b> · THE WHOLE SUITE</small><strong>~1.4 MB</strong><span>three binaries, compiled. They link libc and nothing else.</span><em>hako 805K · hake 322K<br>hakm 146K · 46,085 lines of C</em></div>
         <a class="riso-tag tab-link" href="#spelaeum" data-go="spelaeum"><small><b>図 2</b> · ALSO OF THE ORDER</small><strong>Spelaeum</strong><span>an open model, trained by whoever shows up →</span></a>
         <svg class="riso-cross" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M14 0V28M0 14H28" stroke="currentColor" stroke-width="1.5"/></svg>
       </div>
@@ -1292,8 +1311,13 @@ hako --serve                      <span class="c"># studio, already inside hako<
 <span class="c"># or with Homebrew</span>
 brew install mithraeums/tap/hako mithraeums/tap/hake mithraeums/tap/hakm
 
-<span class="c"># Windows: hako.exe from the release zip, the engine by PowerShell</span>
-irm https://mithraeums.github.io/hakm.ps1 | iex</pre>
+<span class="c"># Windows, in PowerShell: into %USERPROFILE%\.hako\bin, on your PATH</span>
+irm https://mithraeums.github.io/hako.ps1 | iex
+irm https://mithraeums.github.io/hake.ps1 | iex
+irm https://mithraeums.github.io/hakm.ps1 | iex
+
+<span class="c"># or with Nix</span>
+nix profile install github:mithraeums/hako-code github:mithraeums/hako-edit</pre>
     <div class="inst-plat">
       <span><b>macOS</b> arm64 + x86_64</span><span><b>Linux</b> x86_64 · arm64</span><span><b>FreeBSD</b> x86_64</span><span><b>Windows</b> x86_64</span><span><b>iSh</b> source build</span>
     </div>
@@ -1396,12 +1420,13 @@ irm https://mithraeums.github.io/hakm.ps1 | iex</pre>
       <a href="LICENSE">GPL-3.0</a>
       <span class="sep">·</span>
       <a href="privacy">privacy</a>
-      <span class="sep hide-md">·</span>
-      <span class="hide-md" data-field="build-stamp">— BUILD · 2026.06.18 —</span>
+      <span class="sep hide-lg">·</span>
+      <span class="hide-lg" data-field="build-stamp">— BUILD · 2026.06.18 —</span>
       <span class="grow"></span>
-      <a href="html/" title="no-JS plain-text mirror — emacs, lynx, screen readers">plain text ↗</a>
+      <a class="hide-md" href="html/" title="no-JS plain-text mirror — emacs, lynx, screen readers">plain text ↗</a>
       <a href="https://github.com/mithraeums" target="_blank" rel="noopener">source ↗</a>
-      <a class="hide-sm" href="index.html" download="mithraeum.html" title="GPL: this page is yours — take it">⇩ this page</a>
+      <a href="https://github.com/sponsors/mithraeums" target="_blank" rel="noopener">sponsor ↗</a>
+      <a class="hide-md" href="index.html" download="mithraeum.html" title="GPL: this page is yours — take it">⇩ this page</a>
       <a class="hide-md" href="https://github.com/orgs/mithraeums/discussions" target="_blank" rel="noopener">discussions ↗</a>
     </div>
   </div>

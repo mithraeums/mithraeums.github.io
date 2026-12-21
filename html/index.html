@@ -52,12 +52,12 @@
 <h2>Suite — three instruments, one chamber</h2>
   <article id="hake">
     <h3>hake <small>箱 · hako-edit · the box</small></h3>
-    <p class="status">— I — editor &nbsp;·&nbsp; v0.2.2 · stable</p>
+    <p class="status">— I — editor &nbsp;·&nbsp; v0.2.3 · stable</p>
     <p>A single-file modal text editor in C99. Vim keys by default, emacs or nano with a flag; language-aware, multi-pane. Embeds the <code>hako</code> agent in a split pane, so you can talk to a model without leaving your file.</p>
     <p class="sub">— Vim, emacs or nano keys · 40+ syntax modes · 20 themes · a live runner pane and a console · OS-aware clipboard · zero runtime deps beyond libc + curl.</p>
     <dl>
       <dt>CLI</dt><dd>hake</dd>
-      <dt>VERSION</dt><dd>v0.2.2</dd>
+      <dt>VERSION</dt><dd>v0.2.3</dd>
       <dt>LANG</dt><dd>C99 single file</dd>
       <dt>THEMES</dt><dd>20</dd>
       <dt>LICENSE</dt><dd>GPL-3.0</dd>
@@ -66,12 +66,12 @@
   </article>
   <article id="hako">
     <h3>hako <small>箱 · hako-code · the agent</small></h3>
-    <p class="status">— II — agent &nbsp;·&nbsp; v0.4.7 · stable</p>
-    <p>A coding agent in one C file — an <b>~800 KB binary</b> that links libc and nothing else. No Python, no Node, no package manager. Defaults to any installed hako model (<code>hako-sho</code> 3B / <code>hako-koi</code> 7B) — no key, no cloud — and adds 14 cloud providers when you want them. <code>hako --serve</code> puts the same agent in a browser tab; the page is compiled into the binary.</p>
+    <p class="status">— II — agent &nbsp;·&nbsp; v0.4.8 · stable</p>
+    <p>A coding agent in one C file — an <b>~850 KB binary</b> that links libc and nothing else. No Python, no Node, no package manager. Defaults to any installed hako model (<code>hako-sho</code> 3B / <code>hako-koi</code> 7B) — no key, no cloud — and adds 14 cloud providers when you want them. <code>hako --serve</code> puts the same agent in a browser tab; the page is compiled into the binary.</p>
     <p class="sub">— Code search built in (grep · glob · web_fetch) · diffs before it writes · context that folds instead of running out · skills you can switch on as modes · streaming on every provider · trust-gated tools · sha-verified self-update.</p>
     <dl>
       <dt>CLI</dt><dd>hako</dd>
-      <dt>VERSION</dt><dd>v0.4.7</dd>
+      <dt>VERSION</dt><dd>v0.4.8</dd>
       <dt>SIZE</dt><dd>~850 KB</dd>
       <dt>DEPS</dt><dd>libc + curl</dd>
       <dt>PROVIDERS</dt><dd>1 local + 14 cloud</dd>
@@ -81,12 +81,12 @@
   </article>
   <article id="hako studio">
     <h3>hako studio <small>箱 · hako-studio · the chamber</small></h3>
-    <p class="status">— III — studio &nbsp;·&nbsp; v0.2.5 · new</p>
+    <p class="status">— III — studio &nbsp;·&nbsp; v0.2.6 · new</p>
     <p>The agent with a face. The same <code>hako.c</code> compiled to WebAssembly, so it runs <b>on your device, in your browser</b> — no install, no account needed, no backend, and nothing proxied through us. Open it hosted, run the container, or serve it from the binary with <code>hako --serve</code>; it is one piece of software in three shapes.</p>
     <p class="sub">— Your key goes straight to the provider · work stays in your browser or a folder you grant · per-folder sessions · files you can save out · themes, model and provider pickers · sign in to drive your terminal sessions from any device, end to end encrypted.</p>
     <dl>
       <dt>OPEN</dt><dd>hako.mithraeum.studio</dd>
-      <dt>VERSION</dt><dd>v0.2.5</dd>
+      <dt>VERSION</dt><dd>v0.2.6</dd>
       <dt>RUNS</dt><dd>browser · docker · hako --serve</dd>
       <dt>BACKEND</dt><dd>none</dd>
       <dt>LICENSE</dt><dd>GPL-3.0</dd>
@@ -101,7 +101,7 @@
     <dl>
       <dt>CLI</dt><dd>hakm</dd>
       <dt>LIVE</dt><dd>hako-sho · hako-koi</dd>
-      <dt>ENGINE</dt><dd>v0.0.12</dd>
+      <dt>ENGINE</dt><dd>v0.0.13</dd>
       <dt>TIERS</dt><dd>mini · mid · max</dd>
       <dt>LICENSE</dt><dd>GPL-3.0</dd>
     </dl>
@@ -152,6 +152,21 @@ brew install mithraeums/tap/hako mithraeums/tap/hake mithraeums/tap/hakm</pre>
 
 <h2 id="releases">Releases — latest from each chamber</h2>
   <article>
+    <h3>hako-code <small>v0.4.8 · 2026-12-20</small></h3>
+    <p><b>a plan that lasts, lines that stand out</b></p>
+    <p>Claude through Nous or OpenRouter is prompt cached now: hako marked nothing on that wire, so every tool step paid for the whole chat again, and one Opus turn of 27 tool calls took 94 percent of a Nous Plus day. A reply through a router, or from GPT-6, gets 32,000 tokens instead of about 4,000, so a long answer or a big file comes in one piece. Your lines stand apart from hako&rsquo;s, bold on a band a shade off your terminal&rsquo;s ground, and in a terminal that does not say its colors the band follows the Mac&rsquo;s light or dark look. GitHub Models works again on its new host, <code>hako --update</code> updates, and on Windows <code>hako.exe</code> starts on a stock install, in one line: <code>irm https://mithraeums.github.io/hako.ps1 | iex</code>. Nix too, with <code>nix run github:mithraeums/hako-code</code>.</p>
+  </article>
+  <article>
+    <h3>hako-studio <small>v0.2.6 · 2026-12-20</small></h3>
+    <p><b>find in the chat, and hear it through</b></p>
+    <p>Find in this chat: the magnifier, or ctrl+f, counts the matches and steps back through them, newest first. Read aloud sits under each reply and reads from there to the end of the chat, so a turn that came in pieces is heard in one go, and on Android it shows as a player on the lock screen. A phone that changes networks picks the chat up the moment it is back in front instead of 24 seconds later, a reply is drawn as markdown while it streams so nothing jumps when it ends, and copy under each reply takes it whole. The page runs the agent from a named hako-code release, checked by its sha256, so a code push no longer changes it.</p>
+  </article>
+  <article>
+    <h3>hako-edit <small>v0.2.3 · 2026-12-20</small></h3>
+    <p><b>code inside the editor, and on Windows</b></p>
+    <p>hake starts in a Windows console now, conhost or Windows Terminal, in full color, with the code pane running hako and <code>:run</code> running your line: neither had ever worked there. One line installs it: <code>irm https://mithraeums.github.io/hake.ps1 | iex</code>. The agent pane is called code, and <code>ctrl-]</code> in any key mode takes your selection, or the file and line, into it. What code writes lands in the open buffer as it writes, merged line by line with your cursor kept. Vim gains <code>f</code> and <code>t</code> with <code>;</code>, macros and <code>gcc</code>; emacs a kill ring with <code>M-y</code>; nano comments, indents and macros.</p>
+  </article>
+  <article>
     <h3>hako-code <small>v0.4.7 · 2026-12-06</small></h3>
     <p><b>chats that hold, runs that finish</b></p>
     <p>A cloud model gets up to 100 tool steps a turn and writes a big file in one reply, and hako says when your plan&rsquo;s window passes 80 and 90 percent and when a rate limit lifts. With a ChatGPT sign-in, a task runs to the end instead of stopping after each step. Studio on your computer and on your phone shows the chat hako picked back up, view all lists every folder&rsquo;s chats, and a message sent as your phone&rsquo;s network drops arrives once. Underneath: files written whole or not at all, a local model that no longer stalls after hundreds of turns, and what the fuzzer and the sanitizers found, fixed.</p>
@@ -162,9 +177,24 @@ brew install mithraeums/tap/hako mithraeums/tap/hake mithraeums/tap/hakm</pre>
     <p>Over a phone&rsquo;s connection a code session opens in a fraction of a second, what you send shows the moment you send it, and a message sent as the network drops goes again and arrives once. New chat starts a new chat, each folder keeps its own, view all lists every folder&rsquo;s chats, a chat opened mid-reply or after a reconnect is shown whole, and a line after a long quiet has the time above it.</p>
   </article>
   <article>
+    <h3>spelaeum <small>spelaeum v0.0.4 · 2026-12-20</small></h3>
+    <p><b>a deploy that goes all the way</b></p>
+    <p>A deploy no longer stops halfway. The coordinator&rsquo;s fresh build used to throw away the page&rsquo;s trainer before it could be installed, so the page now travels in a folder of its own that the build never touches. A new test builds what a deploy sends exactly as the coordinator does, and fails if the page is missing afterward. The coordinator has run this build since 2026-12-10.</p>
+  </article>
+  <article>
+    <h3>spelaeum <small>spelaeum v0.0.3 · 2026-12-10</small></h3>
+    <p><b>built on a released engine, and no other</b></p>
+    <p>Spelaeum and the hako engine ship apart now, so a deploy builds on the engine release Spelaeum names in <code>engine.pin</code>, checked by its sum, and never on a working copy where an edit not yet pushed could slip in. The release comes from a local copy of its tag or from GitHub, and one with any other sum is refused, with nothing left behind to build from. The page&rsquo;s trainer is built on it too, so a browser tab and the coordinator train on the same released engine, v0.0.13 today.</p>
+  </article>
+  <article>
     <h3>spelaeum <small>spelaeum v0.0.2 · 2026-12-06</small></h3>
     <p><b>the round judged as one</b></p>
     <p>Spelaeum trains one open model on many machines, round by round. A round is now judged as one: the block is the mean of its jobs, and it goes in when the gain clears the difficulty and is at least twice its standard error, since one short job was too small to judge alone. A trainer can send up to four jobs a round, deltas and blocks are packed to a quarter of the size, the page installs to a home screen, and a progress page on Hugging Face redraws the loss and what the model writes after every block.</p>
+  </article>
+  <article>
+    <h3>hako <small>engine v0.0.13 · 2026-12-10</small></h3>
+    <p><b>built for the Mac without a Mac, and it names its wire</b></p>
+    <p>The Mac engine is built by zig on Linux now: three slices joined into one universal binary as Apple&rsquo;s own tool lays one out, the Apple silicon one signed as macOS requires, each asking only for the oldest macOS its chip ran (11 on Apple silicon, 10.15 on Intel). <code>hakm --version</code> names the serve wire it speaks, so hako can say plainly when an engine and an agent no longer match, now that the two ship apart. The trainer builds for the browser again, as Spelaeum&rsquo;s page needs.</p>
   </article>
   <article>
     <h3>hako <small>engine v0.0.12 · 2026-12-06</small></h3>
@@ -361,11 +391,12 @@ brew install mithraeums/tap/hako mithraeums/tap/hake mithraeums/tap/hakm</pre>
   <dt>Credit, counted in work</dt><dd>Every job that passes its check is recorded in the chain under its trainer&rsquo;s key. Seven grades, Corax to Pater, each ten times the last.</dd>
 </dl>
 <p>Nothing there needs us: the code, the method, the chain and the weights are GPL-3.0. Anyone can replay the chain, host the model or run their own.</p>
-<p class="actions"><a href="https://spelaeum.mithraeum.studio" target="_blank" rel="noopener">Enter the cave ↗</a> &nbsp;·&nbsp; <a href="https://github.com/mithraeums/spelaeum" target="_blank" rel="noopener">Source ↗</a> &nbsp;·&nbsp; <a href="https://huggingface.co/datasets/mithraeum/spelaeum" target="_blank" rel="noopener">The mirror ↗</a> &nbsp;·&nbsp; spelaeum v0.0.2</p>
+<p class="actions"><a href="https://spelaeum.mithraeum.studio" target="_blank" rel="noopener">Enter the cave ↗</a> &nbsp;·&nbsp; <a href="https://github.com/mithraeums/spelaeum" target="_blank" rel="noopener">Source ↗</a> &nbsp;·&nbsp; <a href="https://huggingface.co/datasets/mithraeum/spelaeum" target="_blank" rel="noopener">The mirror ↗</a> &nbsp;·&nbsp; spelaeum v0.0.4</p>
 
 <footer>
   <p>© MMXXVI · ordo mithraeum · <a href="../LICENSE">GPL-3.0</a> · <a href="../privacy">privacy</a> · BUILD 2026-10-29</p>
   <p><a href="https://github.com/mithraeums" target="_blank" rel="noopener">source ↗</a> ·
+     <a href="https://github.com/sponsors/mithraeums" target="_blank" rel="noopener">sponsor ↗</a> ·
      <a href="index.html" download>⇩ this page</a> ·
      <a href="https://github.com/orgs/mithraeums/discussions" target="_blank" rel="noopener">discussions ↗</a> ·
      <a href="mailto:contact@mithraeum.studio">contact@mithraeum.studio</a></p>

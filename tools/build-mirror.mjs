@@ -172,6 +172,7 @@ ${spel}
 <footer>
   <p>© MMXXVI · ordo mithraeum · <a href="../LICENSE">GPL-3.0</a> · <a href="../privacy">privacy</a> · BUILD ${esc(MITH.build)}</p>
   <p><a href="${R.org}" target="_blank" rel="noopener">source ↗</a> ·
+     <a href="https://github.com/sponsors/mithraeums" target="_blank" rel="noopener">sponsor ↗</a> ·
      <a href="index.html" download>⇩ this page</a> ·
      <a href="${R.discuss}" target="_blank" rel="noopener">discussions ↗</a> ·
      <a href="mailto:${esc(MITH.email)}">${esc(MITH.email)}</a></p>

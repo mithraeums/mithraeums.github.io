@@ -66,13 +66,13 @@
   </article>
   <article id="hako">
     <h3>hako <small>箱 · hako-code · the agent</small></h3>
-    <p class="status">— II — agent &nbsp;·&nbsp; v0.4.8 · stable</p>
-    <p>A coding agent in one C file — an <b>~850 KB binary</b> that links libc and nothing else. No Python, no Node, no package manager. Defaults to any installed hako model (<code>hako-sho</code> 3B / <code>hako-koi</code> 7B) — no key, no cloud — and adds 14 cloud providers when you want them. <code>hako --serve</code> puts the same agent in a browser tab; the page is compiled into the binary.</p>
+    <p class="status">— II — agent &nbsp;·&nbsp; v0.4.9 · stable</p>
+    <p>A coding agent in one C file — an <b>~910 KB binary</b> that links libc and nothing else. No Python, no Node, no package manager. Defaults to any installed hako model (<code>hako-sho</code> 3B / <code>hako-koi</code> 7B) — no key, no cloud — and adds 14 cloud providers when you want them. <code>hako --serve</code> puts the same agent in a browser tab; the page is compiled into the binary.</p>
     <p class="sub">— Code search built in (grep · glob · web_fetch) · diffs before it writes · context that folds instead of running out · skills you can switch on as modes · streaming on every provider · trust-gated tools · sha-verified self-update.</p>
     <dl>
       <dt>CLI</dt><dd>hako</dd>
-      <dt>VERSION</dt><dd>v0.4.8</dd>
-      <dt>SIZE</dt><dd>~850 KB</dd>
+      <dt>VERSION</dt><dd>v0.4.9</dd>
+      <dt>SIZE</dt><dd>~910 KB</dd>
       <dt>DEPS</dt><dd>libc + curl</dd>
       <dt>PROVIDERS</dt><dd>1 local + 14 cloud</dd>
       <dt>LICENSE</dt><dd>GPL-3.0</dd>
@@ -81,12 +81,12 @@
   </article>
   <article id="hako studio">
     <h3>hako studio <small>箱 · hako-studio · the chamber</small></h3>
-    <p class="status">— III — studio &nbsp;·&nbsp; v0.2.6 · new</p>
+    <p class="status">— III — studio &nbsp;·&nbsp; v0.2.7 · new</p>
     <p>The agent with a face. The same <code>hako.c</code> compiled to WebAssembly, so it runs <b>on your device, in your browser</b> — no install, no account needed, no backend, and nothing proxied through us. Open it hosted, run the container, or serve it from the binary with <code>hako --serve</code>; it is one piece of software in three shapes.</p>
     <p class="sub">— Your key goes straight to the provider · work stays in your browser or a folder you grant · per-folder sessions · files you can save out · themes, model and provider pickers · sign in to drive your terminal sessions from any device, end to end encrypted.</p>
     <dl>
       <dt>OPEN</dt><dd>hako.mithraeum.studio</dd>
-      <dt>VERSION</dt><dd>v0.2.6</dd>
+      <dt>VERSION</dt><dd>v0.2.7</dd>
       <dt>RUNS</dt><dd>browser · docker · hako --serve</dd>
       <dt>BACKEND</dt><dd>none</dd>
       <dt>LICENSE</dt><dd>GPL-3.0</dd>
@@ -101,7 +101,7 @@
     <dl>
       <dt>CLI</dt><dd>hakm</dd>
       <dt>LIVE</dt><dd>hako-sho · hako-koi</dd>
-      <dt>ENGINE</dt><dd>v0.0.13</dd>
+      <dt>ENGINE</dt><dd>v0.0.16</dd>
       <dt>TIERS</dt><dd>mini · mid · max</dd>
       <dt>LICENSE</dt><dd>GPL-3.0</dd>
     </dl>
@@ -152,6 +152,16 @@ brew install mithraeums/tap/hako mithraeums/tap/hake mithraeums/tap/hakm</pre>
 
 <h2 id="releases">Releases — latest from each chamber</h2>
   <article>
+    <h3>hako-code <small>v0.4.9 · 2026-12-22</small></h3>
+    <p><b>what is said arrives whole</b></p>
+    <p>A long reply keeps its end in studio, on your phone and in the editor&rsquo;s pane, where it was cut at about 4,000 characters, and a long prompt or a paste goes in whole, line breaks and all. A tool from an MCP server says what it is given before it runs, and &ldquo;always&rdquo; covers that one tool. File tools stay in the project, a link that leads out of it included, and an edit reads all of a big file where it used to cut it at 4 MB. While a turn runs, the spinner says what it has used so far: calls, tokens, price. Resizing the window mid-reply no longer eats lines of it.</p>
+  </article>
+  <article>
+    <h3>hako-studio <small>v0.2.7 · 2026-12-22</small></h3>
+    <p><b>the chat is already there</b></p>
+    <p>With the page on your phone&rsquo;s home screen, a code session opens with its chat in place, on the line you were reading, and only what came since is fetched: on a slow line a chat of 150 turns ran past for more than four seconds, and is there in a fifth of one. Pictures, sound and video in a reply show in the chat, an edit shows what it changed, and a turn says what it has cost while it runs. The chats that run in the page itself read and edit files now, and take every character a phone types. On a phone the top bar is words and marks instead of pills, all of it on the screen.</p>
+  </article>
+  <article>
     <h3>hako-code <small>v0.4.8 · 2026-12-20</small></h3>
     <p><b>a plan that lasts, lines that stand out</b></p>
     <p>Claude through Nous or OpenRouter is prompt cached now: hako marked nothing on that wire, so every tool step paid for the whole chat again, and one Opus turn of 27 tool calls took 94 percent of a Nous Plus day. A reply through a router, or from GPT-6, gets 32,000 tokens instead of about 4,000, so a long answer or a big file comes in one piece. Your lines stand apart from hako&rsquo;s, bold on a band a shade off your terminal&rsquo;s ground, and in a terminal that does not say its colors the band follows the Mac&rsquo;s light or dark look. GitHub Models works again on its new host, <code>hako --update</code> updates, and on Windows <code>hako.exe</code> starts on a stock install, in one line: <code>irm https://mithraeums.github.io/hako.ps1 | iex</code>. Nix too, with <code>nix run github:mithraeums/hako-code</code>.</p>
@@ -190,6 +200,21 @@ brew install mithraeums/tap/hako mithraeums/tap/hake mithraeums/tap/hakm</pre>
     <h3>spelaeum <small>spelaeum v0.0.2 · 2026-12-06</small></h3>
     <p><b>the round judged as one</b></p>
     <p>Spelaeum trains one open model on many machines, round by round. A round is now judged as one: the block is the mean of its jobs, and it goes in when the gain clears the difficulty and is at least twice its standard error, since one short job was too small to judge alone. A trainer can send up to four jobs a round, deltas and blocks are packed to a quarter of the size, the page installs to a home screen, and a progress page on Hugging Face redraws the loss and what the model writes after every block.</p>
+  </article>
+  <article>
+    <h3>hako <small>engine v0.0.16 · 2026-12-22</small></h3>
+    <p><b>Qwen3.5 starts warm</b></p>
+    <p>Qwen3.5&rsquo;s system message comes back from disk now, its Gated DeltaNet state and all, so a new <code>hakm</code> does not read it again: 5,328 tokens on the 0.8B took 29 s to read on a 4-core iMac, and take 0.06 s from disk. An app that saved its conversation before the system closed it picks up the same way.</p>
+  </article>
+  <article>
+    <h3>hako <small>engine v0.0.15 · 2026-12-21</small></h3>
+    <p><b>Qwen3.5 runs</b></p>
+    <p>The engine runs Qwen3.5: its Gated DeltaNet layers and gated attention, converted from Hugging Face by <code>tools/hf2mlf.py</code> and held to a pass in doubles on the real 0.8B. Tool calls come back in its XML form, it thinks when asked, and <code>hakm MODEL --info</code> tells hako which prompt it takes.</p>
+  </article>
+  <article>
+    <h3>hako <small>engine v0.0.14 · 2026-12-21</small></h3>
+    <p><b>checked for a clean Windows</b></p>
+    <p>Each release now reads what <code>hakm.exe</code> asks Windows for and fails on any DLL a stock Windows lacks, then runs it on the PATH a stock Windows has, not the test machine&rsquo;s. hako and hake once needed MinGW&rsquo;s thread library and never started on a clean Windows while their checks passed, since the test machine had a copy on its PATH from Git for Windows. The engine was always linked whole; now a release can&rsquo;t ship otherwise.</p>
   </article>
   <article>
     <h3>hako <small>engine v0.0.13 · 2026-12-10</small></h3>

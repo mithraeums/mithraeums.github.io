@@ -67,7 +67,7 @@
   <article id="hako">
     <h3>hako <small>箱 · hako-code · the agent</small></h3>
     <p class="status">— II — agent &nbsp;·&nbsp; v0.4.9 · stable</p>
-    <p>A coding agent in one C file — an <b>~910 KB binary</b> that links libc and nothing else. No Python, no Node, no package manager. Defaults to any installed hako model (<code>hako-sho</code> 3B / <code>hako-koi</code> 7B) — no key, no cloud — and adds 14 cloud providers when you want them. <code>hako --serve</code> puts the same agent in a browser tab; the page is compiled into the binary.</p>
+    <p>A coding agent in one C file: an <b>~910 KB binary</b> that links libc and nothing else. No Python, no Node, no package manager. Defaults to any installed hako model (<code>hako-sho</code> 3B / <code>hako-koi</code> 7B), no key and no cloud, and adds 14 cloud providers when you want them. <code>hako --serve</code> puts the same agent in a browser tab, the page inside the binary, and <code>:remote on</code> puts the session you are in on your phone.</p>
     <p class="sub">— Code search built in (grep · glob · web_fetch) · diffs before it writes · context that folds instead of running out · skills you can switch on as modes · streaming on every provider · trust-gated tools · sha-verified self-update.</p>
     <dl>
       <dt>CLI</dt><dd>hako</dd>
@@ -82,7 +82,7 @@
   <article id="hako studio">
     <h3>hako studio <small>箱 · hako-studio · the chamber</small></h3>
     <p class="status">— III — studio &nbsp;·&nbsp; v0.2.7 · new</p>
-    <p>The agent with a face. The same <code>hako.c</code> compiled to WebAssembly, so it runs <b>on your device, in your browser</b> — no install, no account needed, no backend, and nothing proxied through us. Open it hosted, run the container, or serve it from the binary with <code>hako --serve</code>; it is one piece of software in three shapes.</p>
+    <p>The agent with a face. The same <code>hako.c</code> compiled to WebAssembly, so it runs <b>on your device, in your browser</b>: no install, no account needed, no backend, and nothing proxied through us. Open it hosted, run the container, or serve it from the binary with <code>hako --serve</code>; it is one piece of software in three shapes.</p>
     <p class="sub">— Your key goes straight to the provider · work stays in your browser or a folder you grant · per-folder sessions · files you can save out · themes, model and provider pickers · sign in to drive your terminal sessions from any device, end to end encrypted.</p>
     <dl>
       <dt>OPEN</dt><dd>hako.mithraeum.studio</dd>
@@ -94,18 +94,18 @@
     <p class="actions"><a href="https://hako.mithraeum.studio" target="_blank" rel="noopener">Open studio ↗</a> &nbsp;·&nbsp; <a href="https://github.com/mithraeums/hako-studio" target="_blank" rel="noopener">Source ↗</a> &nbsp;·&nbsp; <a href="https://github.com/mithraeums/hako-studio#build--run" target="_blank" rel="noopener">Run the container</a></p>
   </article>
   <article id="hakm">
-    <h3>hakm <small>箱 · hako · in officina</small></h3>
-    <p class="status">— IV — models &nbsp;·&nbsp; koi live</p>
-    <p>Local-first model family. <b>hako-sho</b> (mini · 3B) and <b>hako-koi</b> (mid · 7B · Qwen2.5-Coder + hako wrap) live today on HuggingFace, tool-aware out of the box. A larger <b>koi</b> fine-tune (14B/32B) is queued; <b>samurai</b> (50B+) reserved.</p>
-    <p class="sub">— Native C engine — own loader, Q4_K/Q6_K + int8 kernels, BPE. No llama.cpp, no ggml, no ollama. The agent starts it as a <code>hakm</code> subprocess and stops it when you quit — no server, no daemon.</p>
+    <h3>hakm <small>箱 · hako · the engine</small></h3>
+    <p class="status">— IV — engine &nbsp;·&nbsp; v0.0.17 · on your CPU</p>
+    <p>A C inference engine written from scratch: its own loader, quantizer, kernels and tokenizer, faster than llama.cpp with the same file on a 4-core i3. It runs <b>hako-sho</b> (3B) and <b>hako-koi</b> (7B) from Hugging Face, and Qwen3 and Qwen3.5 weights you convert yourself.</p>
+    <p class="sub">— No llama.cpp, no ggml, no ollama · Q4_K, Q6_K and Q8_0 in AVX2 and NEON · a chat picks up from disk without reading it again · the agent starts it as a <code>hakm</code> subprocess and stops it when you quit: no server, no daemon.</p>
     <dl>
       <dt>CLI</dt><dd>hakm</dd>
-      <dt>LIVE</dt><dd>hako-sho · hako-koi</dd>
-      <dt>ENGINE</dt><dd>v0.0.16</dd>
-      <dt>TIERS</dt><dd>mini · mid · max</dd>
+      <dt>VERSION</dt><dd>v0.0.17</dd>
+      <dt>MODELS</dt><dd>hako-sho · hako-koi</dd>
+      <dt>DEPS</dt><dd>libc + libm + pthread</dd>
       <dt>LICENSE</dt><dd>GPL-3.0</dd>
     </dl>
-    <p class="actions"><a href="#install">curl install ↗</a> &nbsp;·&nbsp; <a href="https://github.com/mithraeums/hako" target="_blank" rel="noopener">Source ↗</a> &nbsp;·&nbsp; <a href="https://github.com/mithraeums/hako#tiers" target="_blank" rel="noopener">Model catalog</a></p>
+    <p class="actions"><a href="#install">curl install ↗</a> &nbsp;·&nbsp; <a href="https://github.com/mithraeums/hako" target="_blank" rel="noopener">Source ↗</a> &nbsp;·&nbsp; <a href="https://huggingface.co/mithraeum" target="_blank" rel="noopener">Models ↗</a></p>
   </article>
 
 <h2 id="creed">Creed</h2>
@@ -133,10 +133,10 @@ brew install mithraeums/tap/hako mithraeums/tap/hake mithraeums/tap/hakm</pre>
 <h2 id="skills">Skills — behaviors for hako, by name</h2>
 <p>Each is a folder in <a href="https://github.com/mithraeums/skills" target="_blank" rel="noopener">mithraeums/skills</a>: a <code>SKILL.md</code> plus helpers. Markdown only — works in hako and in Claude.</p>
 <ul>
-    <li><b>01</b> <a href="https://github.com/mithraeums/skills/tree/main/corp" target="_blank" rel="noopener">corp/</a> — A company in a folder. CEO · DEV · DESIGN · QA · ARCH — routes tasks by domain. Ships as CLAUDE.md + AGENTS.md, molds to its host.</li>
+    <li><b>01</b> <a href="https://github.com/mithraeums/skills/tree/main/corp" target="_blank" rel="noopener">corp/</a> — A company in a folder: CEO, DEV, DESIGN, QA and ARCH agents that route work by domain. Ships as CLAUDE.md + AGENTS.md, molds to its host.</li>
     <li><b>02</b> <a href="https://github.com/mithraeums/skills/tree/main/brief" target="_blank" rel="noopener">brief/</a> — Token-lean output. Cut ~50–75% of length, keep every fact. Drops filler, not information.</li>
     <li><b>03</b> <a href="https://github.com/mithraeums/skills/tree/main/memory" target="_blank" rel="noopener">memory/</a> — Durable cross-session memory: a MEMORY.md index + one-fact-per-file, with recall &amp; dedupe rules. No database.</li>
-    <li><b>04</b> <a href="https://github.com/mithraeums/skills/tree/main/sync" target="_blank" rel="noopener">sync/</a> — Change once, update everywhere — docs, version strings, sibling repos, JSON. Kills the "did I get them all?" miss.</li>
+    <li><b>04</b> <a href="https://github.com/mithraeums/skills/tree/main/sync" target="_blank" rel="noopener">sync/</a> — Change once, update everywhere: docs, version strings, sibling repos, JSON. Kills the "did I get them all?" miss.</li>
     <li><b>05</b> <a href="https://github.com/mithraeums/skills/tree/main/scope" target="_blank" rel="noopener">scope/</a> — Vague ask → goal + explicit non-goals + smallest viable step, before building. Stops scope creep.</li>
     <li><b>06</b> <a href="https://github.com/mithraeums/skills/tree/main/release" target="_blank" rel="noopener">release/</a> — Bump version consistently, write the changelog, generate a multi-repo push-order checklist.</li>
     <li><b>07</b> <a href="https://github.com/mithraeums/skills/tree/main/handoff" target="_blank" rel="noopener">handoff/</a> — Write a START-HERE state doc (done / next / gotchas) so the next session resumes in seconds.</li>
@@ -200,6 +200,11 @@ brew install mithraeums/tap/hako mithraeums/tap/hake mithraeums/tap/hakm</pre>
     <h3>spelaeum <small>spelaeum v0.0.2 · 2026-12-06</small></h3>
     <p><b>the round judged as one</b></p>
     <p>Spelaeum trains one open model on many machines, round by round. A round is now judged as one: the block is the mean of its jobs, and it goes in when the gain clears the difficulty and is at least twice its standard error, since one short job was too small to judge alone. A trainer can send up to four jobs a round, deltas and blocks are packed to a quarter of the size, the page installs to a home screen, and a progress page on Hugging Face redraws the loss and what the model writes after every block.</p>
+  </article>
+  <article>
+    <h3>hako <small>engine v0.0.17 · 2026-12-22</small></h3>
+    <p><b>prompts one and a half times as fast</b></p>
+    <p>A model reads your prompt one and a half times as fast and gives the same replies: on a 4-core iMac 2,400 tokens take 30 s instead of 48 on hako-sho, and 44 s instead of 66 on Qwen3-4B. The engine takes 64 tokens at a time now, where it took 16, and works out the next word once, where the prompt ends, not after every chunk. Each release&rsquo;s page on GitHub says what is in it, where it had only a link.</p>
   </article>
   <article>
     <h3>hako <small>engine v0.0.16 · 2026-12-22</small></h3>
@@ -419,7 +424,7 @@ brew install mithraeums/tap/hako mithraeums/tap/hake mithraeums/tap/hakm</pre>
 <p class="actions"><a href="https://spelaeum.mithraeum.studio" target="_blank" rel="noopener">Enter the cave ↗</a> &nbsp;·&nbsp; <a href="https://github.com/mithraeums/spelaeum" target="_blank" rel="noopener">Source ↗</a> &nbsp;·&nbsp; <a href="https://huggingface.co/datasets/mithraeum/spelaeum" target="_blank" rel="noopener">The mirror ↗</a> &nbsp;·&nbsp; spelaeum v0.0.4</p>
 
 <footer>
-  <p>© MMXXVI · ordo mithraeum · <a href="../LICENSE">GPL-3.0</a> · <a href="../privacy">privacy</a> · BUILD 2026-10-29</p>
+  <p>© MMXXVI · ordo mithraeum · <a href="../LICENSE">GPL-3.0</a> · <a href="../privacy">privacy</a> · BUILD 2026-12-22</p>
   <p><a href="https://github.com/mithraeums" target="_blank" rel="noopener">source ↗</a> ·
      <a href="https://github.com/sponsors/mithraeums" target="_blank" rel="noopener">sponsor ↗</a> ·
      <a href="index.html" download>⇩ this page</a> ·
